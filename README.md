@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0135-candy](https://github.com/keshavSinghania/Dsa/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/keshavSinghania/Dsa/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/keshavSinghania/Dsa/tree/master/0137-single-number-ii) |
+| [0169-majority-element](https://github.com/keshavSinghania/Dsa/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/keshavSinghania/Dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/keshavSinghania/Dsa/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/keshavSinghania/Dsa/tree/master/0239-sliding-window-maximum) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0142-linked-list-cycle-ii](https://github.com/keshavSinghania/Dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/keshavSinghania/Dsa/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/keshavSinghania/Dsa/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/keshavSinghania/Dsa/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/keshavSinghania/Dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/keshavSinghania/Dsa/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/keshavSinghania/Dsa/tree/master/0268-missing-number) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/keshavSinghania/Dsa/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/keshavSinghania/Dsa/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/keshavSinghania/Dsa/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/keshavSinghania/Dsa/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/keshavSinghania/Dsa/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/keshavSinghania/Dsa/tree/master/0215-kth-largest-element-in-an-array) |
@@ -213,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/keshavSinghania/Dsa/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/keshavSinghania/Dsa/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/keshavSinghania/Dsa/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/keshavSinghania/Dsa/tree/master/0621-task-scheduler) |
@@ -243,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0049-group-anagrams](https://github.com/keshavSinghania/Dsa/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/keshavSinghania/Dsa/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/keshavSinghania/Dsa/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/keshavSinghania/Dsa/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/keshavSinghania/Dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/keshavSinghania/Dsa/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/keshavSinghania/Dsa/tree/master/0268-missing-number) |
@@ -627,4 +632,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/keshavSinghania/Dsa/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/keshavSinghania/Dsa/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
