@@ -1,20 +1,14 @@
 class Solution {
     public void moveZeroes(int[] nums) {
-        int ptr2 = 0;
+        int j = 0;
         for(int i = 0; i < nums.length; i++){
-            if(nums[i] == 0){
-                //find the next non zero and then replace it with that
-                ptr2 = i;
-                while(ptr2 < nums.length && nums[ptr2] == 0){
-                    ptr2++;
-                }
-                if(ptr2 == nums.length){
-                    break;
-                }
-                nums[i] = nums[ptr2];
-                nums[ptr2] = 0;
+            //are you non zero ? yes , then swap and increment j
+            if(nums[i] != 0){
+                int temp = nums[i];
+                nums[i] = nums[j];
+                nums[j] = temp;
+                j++;
             }
         }
-        return;
     }
 }
