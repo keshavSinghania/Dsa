@@ -15,33 +15,35 @@
  */
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        Stack<TreeNode> st1 = new Stack<>();
-        Stack<Boolean> st2  = new Stack<>();
+        //USING MORRIS TRAVERSAL THAT IS NOT SPACE COMPLEXITY
+        List<Integer> ans = new ArrayList<>();
 
-        if(root == null) return list;
-        st1.push(root);
-        st2.push(false);
-
-        while(!st1.isEmpty()){
-            TreeNode curr = st1.pop();
-            boolean visited = st2.pop();
-
-            if(visited){
-                list.add(curr.val);
+        while(root != null){
+            if(root.left == null){
+                ans.add(root.val);
+                root = root.right;
             }else{
-                if(curr.right != null){
-                    st1.push(curr.right);
-                    st2.push(false);
+                //now if exists
+                TreeNode curr = root.left;
+                //check if already traversed or not
+
+                //To check it first traverse to the right most part of curr
+                while(curr.right != null && curr.right != root){
+                    curr = curr.right;
                 }
-                st1.push(curr);
-                st2.push(true);
-                if(curr.left != null){
-                    st1.push(curr.left);
-                    st2.push(false);
+
+                //now if right most part point to root (that means already traversed) so , break link , add to the ans and move back to root
+                if(curr.right == root){
+                    curr.right = null;
+                    ans.add(root.val);
+                    root = root.right;
+                }else{
+                    //in this case simply point it to the root 
+                    curr.right = root;
+                    root = root.left;
                 }
             }
         }
-        return list;
+        return ans;
     }
 }
