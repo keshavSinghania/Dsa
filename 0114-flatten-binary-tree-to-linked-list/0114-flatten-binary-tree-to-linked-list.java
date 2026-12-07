@@ -15,25 +15,18 @@
  */
 class Solution {
     public void flatten(TreeNode root) {
-        List<TreeNode> list = new ArrayList<>();
-        storeToList(root, list);
-        
-        //traverse our list and update our tree
-        for(int i = 0; i < list.size(); i++){
-            list.get(i).left = null;
-            if(i < list.size() - 1){
-                list.get(i).right = list.get(i + 1);
+        while(root != null){
+            if(root.left != null){
+                TreeNode curr = root.left;
+                while(curr.right != null){
+                    curr = curr.right;
+                }
+                curr.right = root.right;
+                root.right = root.left;
+                root.left = null;
             }else{
-                list.get(i).right = null;
+                root = root.right;
             }
         }
-    }
-    //fucntion to traverse pre order traversal and store in the list
-    public void storeToList(TreeNode root, List<TreeNode> list){
-        if(root == null) return;
-
-        list.add(root);
-        storeToList(root.left, list);
-        storeToList(root.right, list);
     }
 }
