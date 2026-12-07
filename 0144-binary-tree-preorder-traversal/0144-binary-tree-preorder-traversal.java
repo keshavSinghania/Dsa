@@ -15,20 +15,32 @@
  */
 class Solution {
     public List<Integer> preorderTraversal(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        Stack<TreeNode> st = new Stack<>();
-        if(root == null) return list;
-        st.add(root);
-        while(!st.isEmpty()){
-            TreeNode top = st.pop();
-            list.add(top.val);
-            if(top.right != null){
-                st.push(top.right);
-            }
-            if(top.left != null){
-                st.push(top.left);
+        List<Integer> ans = new ArrayList<>();
+        while(root != null){
+
+            //check if left exists
+            if(root.left != null){
+                //check if left is already traversed
+                TreeNode curr = root.left;
+                while(curr.right != null && curr.right != root){
+                    curr = curr.right;
+                }
+
+                //if curr is traversed change root to right
+                if(curr.right == root){
+                    curr.right = null;
+                    root = root.right;
+                }else{
+                    //connect end with root and move left
+                    curr.right = root;
+                    ans.add(root.val);
+                    root = root.left;
+                }
+            }else{
+                ans.add(root.val);
+                root = root.right;
             }
         }
-        return list;
+        return ans;
     }
 }
