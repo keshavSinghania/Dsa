@@ -15,23 +15,14 @@
  */
 class Solution {
     public boolean isValidBST(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        traverse(root, list);
-
-        int prev = list.get(0);
-
-        for(int i = 1; i < list.size(); i++){
-            if(list.get(i) <= prev){
-                return false;
-            }
-            prev = list.get(i);
-        }
-        return true;
+        long min = Long.MIN_VALUE;
+        long max = Long.MAX_VALUE;
+        return findAns(root, min, max);
     }
-    public void traverse(TreeNode root, List<Integer> list){
-        if(root == null) return;
-        traverse(root.left, list);
-        list.add(root.val);
-        traverse(root.right, list);
+    public boolean findAns(TreeNode root, long min, long max){
+        if(root == null) return true;
+        if(root.val <= min || root.val >= max) return false;
+
+        return findAns(root.left, min, root.val) && findAns(root.right, root.val, max);
     }
 }
