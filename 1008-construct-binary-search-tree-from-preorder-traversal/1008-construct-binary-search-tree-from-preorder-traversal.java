@@ -14,25 +14,21 @@
  * }
  */
 class Solution {
+    int i = 0;
     public TreeNode bstFromPreorder(int[] preorder) {
         if(preorder.length == 0) return null;
-        TreeNode ans = new TreeNode(preorder[0]);
-
-        for(int i = 1; i < preorder.length; i++){
-            ans = putMe(preorder[i], ans);
-        }
-        return ans;
+        return addNodes(preorder, Integer.MIN_VALUE, Integer.MAX_VALUE);
     }
-    //function which will be putting each node perfectly into a binary search tree
-    public TreeNode putMe(int value, TreeNode root){
-        if(root == null){
-            return new TreeNode(value);
-        }
-        if(root.val > value){
-            root.left = putMe(value, root.left);
-        }else{
-            root.right = putMe(value, root.right);
-        }
+    public TreeNode addNodes(int[] preorder, int min, int max){
+        if(i >= preorder.length) return null;
+        int val = preorder[i];
+        if (val <= min || val >= max) return null;
+
+        TreeNode root = new TreeNode(val);
+        i++;
+        root.left = addNodes(preorder, min, val);
+        root.right = addNodes(preorder, val, max);
         return root;
+        
     }
 }
