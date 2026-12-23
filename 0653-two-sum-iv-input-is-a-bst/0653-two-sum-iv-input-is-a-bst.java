@@ -13,31 +13,69 @@
  *     }
  * }
  */
+class BSTIterator {
+    Stack<TreeNode> st = new Stack<>();
+    boolean reverse;
+
+    public BSTIterator(TreeNode root, boolean reverse){
+        this.reverse = reverse;
+        pushAll(root);
+    }
+
+    public void pushAll(TreeNode root){
+        while(root != null){
+            st.push(root);
+            if(reverse){
+                root = root.right;
+            }else{
+                root = root.left;
+            }
+        }
+    }
+
+    public int next(){
+        TreeNode node = st.pop();
+        if(reverse){
+            pushAll(node.left);
+        }else{
+            pushAll(node.right);
+        }
+        return node.val;
+    }
+    public boolean hasNext(){
+        return !st.isEmpty();
+    }
+}
 class Solution {
     public boolean findTarget(TreeNode root, int k) {
-        ArrayList<Integer> list = new ArrayList<>();
-        inorder(root, list);
+        if(root == null) return false;
 
-        //now we have the list with sorted value in it(uisng two pointer)
-        int ptr1 = 0;
-        int ptr2 = list.size() - 1;
+        BSTIterator left = new BSTIterator(root, false);
+        BSTIterator right = new BSTIterator(root, true);
+
+        int ptr1 = left.next();
+        int ptr2 = right.next();
 
         while(ptr1 < ptr2){
-            int sum = list.get(ptr1) + list.get(ptr2);
-            if(sum == k) return true;
-            if(sum < k){
-                ptr1++;
-            }else{
-                ptr2--;
+            int sum = ptr1 + ptr2;
+
+            if(sum == k){
+                return true;
+            }else if(sum < k){
+                if(left.hasNext()){
+                    ptr1 = left.next();
+                }else{
+                    return false;
+                }
+            }
+            else{
+                if(right.hasNext()){
+                    ptr2 =right.next();
+                }else{
+                    return false;
+                }
             }
         }
         return false;
-    }
-    //function to perform inorder traversal 
-    public void inorder(TreeNode root, ArrayList<Integer> list){
-        if(root == null) return;
-        inorder(root.left, list);
-        list.add(root.val);
-        inorder(root.right, list);
     }
 }
