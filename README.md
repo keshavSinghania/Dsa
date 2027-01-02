@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0136-single-number](https://github.com/keshavSinghania/Dsa/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/keshavSinghania/Dsa/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/keshavSinghania/Dsa/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/keshavSinghania/Dsa/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/keshavSinghania/Dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/keshavSinghania/Dsa/tree/master/0216-combination-sum-iii) |
 | [0238-product-of-array-except-self](https://github.com/keshavSinghania/Dsa/tree/master/0238-product-of-array-except-self) |
@@ -459,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0144-binary-tree-preorder-traversal](https://github.com/keshavSinghania/Dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/keshavSinghania/Dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/keshavSinghania/Dsa/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/keshavSinghania/Dsa/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/keshavSinghania/Dsa/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/keshavSinghania/Dsa/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/keshavSinghania/Dsa/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -479,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0037-sudoku-solver](https://github.com/keshavSinghania/Dsa/tree/master/0037-sudoku-solver) |
 | [0079-word-search](https://github.com/keshavSinghania/Dsa/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/keshavSinghania/Dsa/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/keshavSinghania/Dsa/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/keshavSinghania/Dsa/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Heap (Priority Queue)
 |  |
@@ -708,6 +711,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0104-maximum-depth-of-binary-tree](https://github.com/keshavSinghania/Dsa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/keshavSinghania/Dsa/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/keshavSinghania/Dsa/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/keshavSinghania/Dsa/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/keshavSinghania/Dsa/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/keshavSinghania/Dsa/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0513-find-bottom-left-tree-value](https://github.com/keshavSinghania/Dsa/tree/master/0513-find-bottom-left-tree-value) |
@@ -738,6 +742,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/keshavSinghania/Dsa/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/keshavSinghania/Dsa/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/keshavSinghania/Dsa/tree/master/0547-number-of-provinces) |
 ## Iterator
 |  |
